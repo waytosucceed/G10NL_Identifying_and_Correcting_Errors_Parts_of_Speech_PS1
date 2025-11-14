@@ -1,0 +1,142 @@
+{
+  "heading": "Identifying and Correcting Errors: Parts of Speech",
+  "topics": [
+    {
+      "heading": "Identifying and Correcting Errors: Parts of Speech",
+      "questions": [
+  {
+    "questionNo": 1,
+    "question": [
+      "Identify the error in the sentence:<br> \"His continuous approach to solving problems was filled with unnecessary certainness.\""
+    ],
+    "options": [
+      { "text": "\"Certainness\" should be replaced with \"certainty\"" },
+      { "text": "\"Continuous\" should be \"continual\"" },
+      { "text": "\"Was\" should be \"were\"" },
+      { "text": "\"Problems\" needs an article" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 2,
+    "question": [
+      "Use the right option to fill in the blank:<br> \"The instructions were to submit the report carefully and _____ all calculations.\""
+    ],
+    "options": [
+      { "text": "checking" },
+      { "text": "to check" },
+      { "text": "check" },
+      { "text": "for checking" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 3,
+    "question": [
+      "Why is the following sentence incorrect?<br> \"Neither of the students hadn't completed their assignment.\""
+    ],
+    "options": [
+      { "text": "Missing the subject" },
+      { "text": "It uses a double negative" },
+      { "text": "\"Their\" should be \"his\"" },
+      { "text": "\"Assignment\" should be plural" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 4,
+    "question": [
+      "Identify the error relating to adjective order:<br> \"She bought a beautiful big Victorian house last summer.\""
+    ],
+    "options": [
+      { "text": "\"Beautiful\" and \"big\" are cumulative, not coordinate adjectives, so they need a comma between them." },
+      { "text": "\"Victorian\" is used incorrectly" },
+      { "text": "\"Beautiful big\" should have a comma" },
+      { "text": "\"Victorian\" should come before \"big\"" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 5,
+    "question": [
+      "What is wrong with this sentence concerning the pronoun case?<br> \"Between you and I, the decision made by the committee was unfair.\""
+    ],
+    "options": [
+      { "text": "\"I\" should be \"me\"" },
+      { "text": "\"You\" should be capitalised" },
+      { "text": "\"Committee\" should take a plural pronoun" },
+      { "text": "\"The\" should be removed" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 6,
+    "question": [
+      "Fill the blank with the correct adverb form:<br> \"The students worked _____ on their project, ensuring quality outcomes.\""
+    ],
+    "options": [
+      { "text": "diligent" },
+      { "text": "diligence" },
+      { "text": "more diligent" },
+      { "text": "diligently" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 7,
+    "question": [
+      "Spot the error in the sentence:<br> \"The teacher spoke harshly during the class, yet she treated students kind.\""
+    ],
+    "options": [
+      { "text": "\"Harshly\" should be \"harsh\"" },
+      { "text": "\"Kind\" should be \"kindly\"" },
+      { "text": "\"Yet\" is incorrectly used" },
+      { "text": "\"During\" should be \"in\"" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 8,
+    "question": [
+      "Select the correct option to replace the error:<br> \"She was the most unique candidate among all the applicants.\""
+    ],
+    "options": [
+      { "text": "very unique" },
+      { "text": "unique" },
+      { "text": "more unique" },
+      { "text": "uniquer" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 9,
+    "question": [
+      "What is the issue in this sentence?<br> \"The data shows their results were exceptional; they themself celebrated afterwards.\""
+    ],
+    "options": [
+      { "text": "\"Themself\" should be \"themselves\"" },
+      { "text": "\"Their\" should be \"there\"" },
+      { "text": "\"Exceptional\" should be adverbial" },
+      { "text": "\"Were\" should be \"was\"" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 10,
+    "question": [
+      "Choose the sentence with correct adjective placement:"
+    ],
+    "options": [
+      { "text": "The manager reviewed the new strategic important plans." },
+      { "text": "The manager reviewed the strategic important new plans." },
+      { "text": "The manager reviewed the important new strategic plans." },
+      { "text": "The manager reviewed the important strategic new plans." }
+    ],
+    "answer": 2
+  }
+]
+
+
+    }
+  ]
+}
